@@ -90,3 +90,46 @@ MEDIA_URL = '/media/'
 MEDIA_ROOT = os.path.join(BASE_DIR, 'media')
 
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
+
+JAZZMIN_SETTINGS = {
+    'site_title': 'кондитерская',
+    'site_header': 'панель управления магазина',
+    'site_brand': 'Кондитерская😎',
+    'welcome_sign': 'добро пожаловать в управления магазина',
+
+    'search_model': ['myapp.Product', 'myapp.Review'],
+    'topmenu_links': [
+        {
+            'name': 'СУПЕРПУПЕРМАГАЗИН',
+            'url': 'admin:index',
+        },
+        {
+            'name': 'google',
+            'url': 'https://www.google.com',
+            'new_window': True,
+        }
+    ],
+
+    "icons": {
+        "myapp.Review": "fas fa-tag",
+        "myapp.Product": "fas fa-cookie",
+    },
+}
+
+JAZZMIN_UI_TWEAKS = {
+    "theme": "cyborg", #solar lux darkly etc cyborg minty
+
+    "navbar_small_text": True,
+    "footer_small_text": True,
+    "body_small_text": True,
+
+    "brand_colour": "navbar-warning",
+    "accent": "accent-warning",
+
+    "navbar": "navbar-warning navbar-light",
+    "no_navbar_border": True,
+
+    "sidebar": "sidebar-light-info",
+    "sidebar_nav_small_text": True,
+
+}
