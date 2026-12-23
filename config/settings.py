@@ -95,9 +95,17 @@ JAZZMIN_SETTINGS = {
     'site_title': 'кондитерская',
     'site_header': 'панель управления магазина',
     'site_brand': 'Кондитерская😎',
+
     'welcome_sign': 'добро пожаловать в управления магазина',
 
+    'custom_css' : 'css/custom_admin.css',
+    'copyright' : 'ЭтоСуперКондитерская🙂',
+
     'search_model': ['myapp.Product', 'myapp.Review'],
+
+    'show_sidebar': True,
+    'navigation_expanded': True,
+
     'topmenu_links': [
         {
             'name': 'СУПЕРПУПЕРМАГАЗИН',
@@ -114,6 +122,9 @@ JAZZMIN_SETTINGS = {
         "myapp.Review": "fas fa-tag",
         "myapp.Product": "fas fa-cookie",
     },
+    'related_modal_active': False,
+    'show_ui_builder' : True,
+    'show_theme_chooser' : True,
 }
 
 JAZZMIN_UI_TWEAKS = {
